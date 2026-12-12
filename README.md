@@ -146,3 +146,8 @@ GOOGLE_APPLICATION_CREDENTIALS=key.json npx tsx scripts/setRole.ts <your-email> 
 ```
 
 `key.json` is a service-account key. Never commit it.
+
+## Team
+
+- Aarav Kulshresth ([@aaravkulshrestha](https://github.com/aaravkulshrestha))
+
